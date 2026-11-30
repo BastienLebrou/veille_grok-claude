@@ -27,6 +27,7 @@ veilles/
   2026-11-12_geoai.md   # Esri ArcGIS GeoAI (MCP, EO-DINO), Axis Spatial benchmarks, Planet AI App, MapAI, GENIUS
   2026-11-13_geoai.md   # Benchmarks VHR GeoFMs, gouvernance GeoAI Afrique, opengeos/geoai + skills Claude
   2026-11-14_geoai.md   # Agents géospatiaux, leaderboard Axis Spatial (Claude), PangeAI siting, papers FM/VLMs EO
+  2026-11-30_geoai.md   # Global Canopy Atlas (LiDAR), geoai-py 0.44.1, LoCA vs AlphaEarth, rapport ADB EO agricole
 ```
 
 ## Convention
@@ -39,15 +40,20 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-11-30 | `veilles/2026-11-30_geoai.md` | Grok |
+| 2026-11-29 | `veilles/2026-11-29_geoai.md` | Grok |
+| 2026-11-28 | `veilles/2026-11-28_geoai.md` | Grok |
+| 2026-11-27 | `veilles/2026-11-27_geoai.md` | Grok |
+| 2026-11-26 | `veilles/2026-11-26_geoai.md` | Grok |
+| 2026-11-25 | `veilles/2026-11-25_geoai.md` | Grok |
+| 2026-11-24 | `veilles/2026-11-24_geoai.md` | Grok |
+| 2026-11-23 | `veilles/2026-11-23_geoai.md` | Grok |
+| 2026-11-22 | `veilles/2026-11-22_geoai.md` | Grok |
+| 2026-11-21 | `veilles/2026-11-21_geoai.md` | Grok |
+| 2026-11-20 | `veilles/2026-11-20_geoai.md` | Grok |
+| 2026-11-19 | `veilles/2026-11-19_geoai.md` | Grok |
+| 2026-11-18 | `veilles/2026-11-18_geoai.md` | Grok |
+| 2026-11-17 | `veilles/2026-11-17_geoai.md` | Grok |
+| 2026-11-16 | `veilles/2026-11-16_geoai.md` | Grok |
+| 2026-11-15 | `veilles/2026-11-15_geoai.md` | Grok |
 | 2026-11-14 | `veilles/2026-11-14_geoai.md` | Grok |
-| 2026-11-13 | `veilles/2026-11-13_geoai.md` | Grok |
-| 2026-11-12 | `veilles/2026-11-12_geoai.md` | Grok |
-| 2026-11-11 | `veilles/2026-11-11_geoai.md` | Grok |
-| 2026-11-10 | `veilles/2026-11-10_geoai.md` | Grok |
-| 2026-11-09 | `veilles/2026-11-09_geoai.md` | Grok |
-| 2026-11-07 | `veilles/2026-11-07_geoai.md` | Grok |
-| 2026-11-06 | `veilles/2026-11-06_geoai.md` | Grok |
-| 2026-11-05 | `veilles/2026-11-05_geoai.md` | Grok |
-| 2026-11-04 | `veilles/2026-11-04_geoai.md` | Grok |
-| 2026-11-03 | `veilles/2026-11-03_geoai.md` | Grok |
-| 2026-11-02 | `veilles/2026-11-02_geoai.md` | Grok |
