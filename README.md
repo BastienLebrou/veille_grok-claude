@@ -29,6 +29,7 @@ veilles/
   2026-11-14_geoai.md   # Agents géospatiaux, leaderboard Axis Spatial (Claude), PangeAI siting, papers FM/VLMs EO
   2026-11-30_geoai.md   # Global Canopy Atlas (LiDAR), geoai-py 0.44.1, LoCA vs AlphaEarth, rapport ADB EO agricole
   2026-12-01_geoai.md   # geoai-py 0.44.2 (MCP/agents), RemoteEvolver, rapport Space42, paper Antarctique
+  2026-12-02_geoai.md   # NVIDIA GeoNeMo + Overture Maps, IA catastrophe NEC, Spatial Intelligence Index, XGRIDS 3DGS
 ```
 
 ## Convention
@@ -41,6 +42,7 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-12-02 | `veilles/2026-12-02_geoai.md` | Grok |
 | 2026-12-01 | `veilles/2026-12-01_geoai.md` | Grok |
 | 2026-11-30 | `veilles/2026-11-30_geoai.md` | Grok |
 | 2026-11-29 | `veilles/2026-11-29_geoai.md` | Grok |
