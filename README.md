@@ -32,6 +32,7 @@ veilles/
   2026-12-02_geoai.md   # NVIDIA GeoNeMo + Overture Maps, IA catastrophe NEC, Spatial Intelligence Index, XGRIDS 3DGS
   2026-12-06_geoai.md   # Benchmarks Axis Spatial (Gemini 4 Neon), agent GeoAI Arctique, GeoNeMo follow-up, papers ouragan/glissements
   2026-12-07_geoai.md   # GeoNeMo open GitHub, geoai-datacubes, GeoHeight-Bench, Verra Space, GeoFaham agents
+  2026-12-08_geoai.md   # SpaceShift land use AI, NATO GEOINT, Axis Spatial leaderboard, GeoFaham
 ```
 
 ## Convention
@@ -44,6 +45,7 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-12-08 | `veilles/2026-12-08_geoai.md` | Grok |
 | 2026-12-07 | `veilles/2026-12-07_geoai.md` | Grok |
 | 2026-12-06 | `veilles/2026-12-06_geoai.md` | Grok |
 | 2026-12-02 | `veilles/2026-12-02_geoai.md` | Grok |
