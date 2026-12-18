@@ -40,6 +40,7 @@ veilles/
   2026-12-13_geoai.md   # Reconstruction 3D (Vega), GeoNeMo, paper Cornell/Planet, Octave Digital Twin
   2026-12-14_geoai.md   # MCP Esri/Claude, Octave BKG, LingBot-Map, paper Cornell, Meridian MIT
   2026-12-15_geoai.md   # GeoNeMo agents, Digital Twin Allemagne, GeoAI Skills, Cornell NeurIPS, benchmarks Axis
+  2026-12-18_geoai.md   # Esri MCP GA, Mappls World 3D, Space42 rapport agentic AI, skills GIS (qgis-agent), XGRIDS L3
 ```
 
 ## Convention
@@ -52,6 +53,7 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-12-18 | `veilles/2026-12-18_geoai.md` | Grok |
 | 2026-12-15 | `veilles/2026-12-15_geoai.md` | Grok |
 | 2026-12-14 | `veilles/2026-12-14_geoai.md` | Grok |
 | 2026-12-13 | `veilles/2026-12-13_geoai.md` | Grok |
