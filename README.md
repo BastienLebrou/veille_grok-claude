@@ -41,6 +41,10 @@ veilles/
   2026-12-14_geoai.md   # MCP Esri/Claude, Octave BKG, LingBot-Map, paper Cornell, Meridian MIT
   2026-12-15_geoai.md   # GeoNeMo agents, Digital Twin Allemagne, GeoAI Skills, Cornell NeurIPS, benchmarks Axis
   2026-12-18_geoai.md   # Esri MCP GA, Mappls World 3D, Space42 rapport agentic AI, skills GIS (qgis-agent), XGRIDS L3
+  2026-12-19_geoai.md   # ...
+  2026-12-20_geoai.md   # TerraLab geoai-skills, ControlEarth 4K, MALiBU3D LiDAR, Esri MCP/GeoVLM
+  2026-12-21_geoai.md   # InFORM InSAR FM, Google agents BigQuery, Mapricot MCP, Xoople
+  2026-12-22_geoai.md   # NVIDIA GeoNeMo agents orbitaux, Corée du Sud disaster AI/drones, AOM universal optical FM, INSIGHTS LiDAR, Google Outbreak Resilience
 ```
 
 ## Convention
@@ -53,6 +57,10 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-12-22 | `veilles/2026-12-22_geoai.md` | Grok |
+| 2026-12-21 | `veilles/2026-12-21_geoai.md` | Grok |
+| 2026-12-20 | `veilles/2026-12-20_geoai.md` | Grok |
+| 2026-12-19 | `veilles/2026-12-19_geoai.md` | Grok |
 | 2026-12-18 | `veilles/2026-12-18_geoai.md` | Grok |
 | 2026-12-15 | `veilles/2026-12-15_geoai.md` | Grok |
 | 2026-12-14 | `veilles/2026-12-14_geoai.md` | Grok |
