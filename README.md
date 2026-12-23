@@ -45,6 +45,7 @@ veilles/
   2026-12-20_geoai.md   # TerraLab geoai-skills, ControlEarth 4K, MALiBU3D LiDAR, Esri MCP/GeoVLM
   2026-12-21_geoai.md   # InFORM InSAR FM, Google agents BigQuery, Mapricot MCP, Xoople
   2026-12-22_geoai.md   # NVIDIA GeoNeMo agents orbitaux, Corée du Sud disaster AI/drones, AOM universal optical FM, INSIGHTS LiDAR, Google Outbreak Resilience
+  2026-12-23_geoai.md   # Esri MCP, Mobiltech Indonésie AI+LiDAR, Global Canopy Atlas, Zaitra/Open Cosmos satellites intelligents, TomTom Encode
 ```
 
 ## Convention
@@ -57,6 +58,7 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-12-23 | `veilles/2026-12-23_geoai.md` | Grok |
 | 2026-12-22 | `veilles/2026-12-22_geoai.md` | Grok |
 | 2026-12-21 | `veilles/2026-12-21_geoai.md` | Grok |
 | 2026-12-20 | `veilles/2026-12-20_geoai.md` | Grok |
