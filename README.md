@@ -47,6 +47,7 @@ veilles/
   2026-12-22_geoai.md   # NVIDIA GeoNeMo agents orbitaux, Corée du Sud disaster AI/drones, AOM universal optical FM, INSIGHTS LiDAR, Google Outbreak Resilience
   2026-12-23_geoai.md   # Esri MCP, Mobiltech Indonésie AI+LiDAR, Global Canopy Atlas, Zaitra/Open Cosmos satellites intelligents, TomTom Encode
   2026-12-26_geoai.md   # GeoNeMo agents, Esri GeoVLM beta, InFORM InSAR FM, Kosmo-GFM, agents QGIS & IA onboard
+  2026-12-27_geoai.md   # PRESAGE disaster AI agents, skills LiDAR/QGIS, MALiBU3D & INSIGHTS LiDAR, Meridian MIT
 ```
 
 ## Convention
@@ -59,6 +60,7 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-12-27 | `veilles/2026-12-27_geoai.md` | Grok |
 | 2026-12-26 | `veilles/2026-12-26_geoai.md` | Grok |
 | 2026-12-23 | `veilles/2026-12-23_geoai.md` | Grok |
 | 2026-12-22 | `veilles/2026-12-22_geoai.md` | Grok |
