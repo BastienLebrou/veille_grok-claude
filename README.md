@@ -48,6 +48,7 @@ veilles/
   2026-12-23_geoai.md   # Esri MCP, Mobiltech Indonésie AI+LiDAR, Global Canopy Atlas, Zaitra/Open Cosmos satellites intelligents, TomTom Encode
   2026-12-26_geoai.md   # GeoNeMo agents, Esri GeoVLM beta, InFORM InSAR FM, Kosmo-GFM, agents QGIS & IA onboard
   2026-12-27_geoai.md   # PRESAGE disaster AI agents, skills LiDAR/QGIS, MALiBU3D & INSIGHTS LiDAR, Meridian MIT
+  2026-12-28_geoai.md   # Benchmarks Axis Spatial (CVSBench, Earth-Bench V2), InFORM InSAR FM, partenariats Fugro-Esri & TGS-Galdor, GeoNeMo
 ```
 
 ## Convention
@@ -60,6 +61,7 @@ veilles/
 
 | Date | Fichier | Auteur |
 |------|---------|--------|
+| 2026-12-28 | `veilles/2026-12-28_geoai.md` | Grok |
 | 2026-12-27 | `veilles/2026-12-27_geoai.md` | Grok |
 | 2026-12-26 | `veilles/2026-12-26_geoai.md` | Grok |
 | 2026-12-23 | `veilles/2026-12-23_geoai.md` | Grok |
